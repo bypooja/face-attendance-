@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background Circle -->
+  <circle cx="50" cy="50" r="48" fill="#9D174D"/>
+  
+  <!-- Face Outline -->
+  <circle cx="50" cy="45" r="25" fill="none" stroke="white" stroke-width="3"/>
+  
+  <!-- Eyes -->
+  <circle cx="40" cy="40" r="3" fill="white"/>
+  <circle cx="60" cy="40" r="3" fill="white"/>
+  
+  <!-- Smile -->
+  <path d="M 38 52 Q 50 62 62 52" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Corner Brackets -->
+  <path d="M 15 25 L 15 15 L 25 15" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 85 25 L 85 15 L 75 15" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 15 75 L 15 85 L 25 85" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 85 75 L 85 85 L 75 85" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>
